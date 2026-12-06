@@ -48,7 +48,7 @@ Rick and Morty evrenindeki **tüm karakterleri, bölümleri ve konumları** keş
 
 ## Kurulum
 
-Node.js **22.22 veya üzeri** gerekir.
+Node.js **24 veya üzeri** gerekir.
 
 ```bash
 npm install
@@ -88,7 +88,6 @@ docker compose up --build
 - [TanStack Query 5](https://tanstack.com/query) — veri çekme ve önbellek
 - [Tailwind CSS 4](https://tailwindcss.com/) — tasarım token'ları ile açık/koyu tema
 - [Radix UI](https://www.radix-ui.com/) — menü ve mobil çekmece
-- [Motion](https://motion.dev/) — sayfa geçişleri
 - [Lucide](https://lucide.dev/) — ikonlar
 - [Vitest](https://vitest.dev/) + [Testing Library](https://testing-library.com/) — testler
 
